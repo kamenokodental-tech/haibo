@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">My Website</div>
+      <ul>
+        <li><a href="#home">ホーム</a></li>
+        <li><a href="#about">について</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>ようこそ</h1>
+      <p>シンプルで美しいウェブサイトへようこそ。</p>
+      <a href="#about" class="btn">詳しく見る</a>
+    </section>
+
+    <section id="about" class="about">
+      <h2>について</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>シンプル</h3>
+          <p>シンプルで使いやすいデザインを心がけています。</p>
+        </div>
+        <div class="card">
+          <h3>レスポンシブ</h3>
+          <p>スマートフォンからデスクトップまで対応しています。</p>
+        </div>
+        <div class="card">
+          <h3>モダン</h3>
+          <p>最新のウェブ技術を使って構築されています。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>お問い合わせ</h2>
+      <form>
+        <input type="text" placeholder="お名前" required>
+        <input type="email" placeholder="メールアドレス" required>
+        <textarea placeholder="メッセージ" rows="5" required></textarea>
+        <button type="submit" class="btn">送信する</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Website. All rights reserved.</p>
+  </footer>
+</body>
+</html>
